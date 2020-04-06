@@ -1,6 +1,16 @@
-## Welcome to the Paint wiki!
-This is the first screen user will see after opening the application.
+# Welcome to the Paint wiki!
 
+
+## This application contains simple paint tools such as:
+1. Brush
+2. Shapes (Rectangle and Circle)
+3. Fill
+4. Eraser
+5. Color picker
+6. Undo / Redo
+7. Save / Load
+
+This is the first screen user will see after opening the application.
 ![User interface](https://github.com/Moaaz-Rafique/Paint/blob/master/sfml/savefiles/user%20interface.PNG)
 
 ### This is a basic yet powerful application which can be used to create different artworks such as:
