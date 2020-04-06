@@ -11,7 +11,7 @@
 7. Save / Load
 
 This is the first screen user will see after opening the application.
-![User interface](https://github.com/Moaaz-Rafique/Paint/blob/master/sfml/savefiles/user%20interface.PNG)
+![User interface](https://github.com/Moaaz-Rafique/Paint/blob/master/sfml/savefiles/new%20interface.PNG)
 
 ### This is a basic yet powerful application which can be used to create different artworks such as:
 ![home](https://github.com/Moaaz-Rafique/Paint/blob/master/sfml/savefiles/home.png)
