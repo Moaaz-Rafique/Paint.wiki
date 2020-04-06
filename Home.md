@@ -10,7 +10,7 @@
 6. Undo / Redo
 7. Save / Load
 
-This is the first screen user will see after opening the application.
+### This is the first screen user will see after opening the application.
 ![User interface](https://github.com/Moaaz-Rafique/Paint/blob/master/sfml/savefiles/new%20interface.PNG)
 
 ### This is a basic yet powerful application which can be used to create different artworks such as:
